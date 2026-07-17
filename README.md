@@ -7,7 +7,7 @@ CLI for combining logs from multiple [Nomad](https://github.com/hashicorp/nomad)
 If you have `go` installed, you can install the binary with:
 
 ```sh
-go install github.com/stefanvanburen/nomadlogs@latest
+go install go.vanburen.xyz/nomadlogs@latest
 ```
 
 ## Running

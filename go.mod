@@ -1,4 +1,4 @@
-module github.com/stefanvanburen/nomadlogs
+module go.vanburen.xyz/nomadlogs
 
 go 1.17
 
